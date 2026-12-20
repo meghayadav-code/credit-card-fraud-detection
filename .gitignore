@@ -1,0 +1,30 @@
+
+# venv/
+# __pycache__/
+# *.pyc
+# .streamlit/secrets.toml
+
+
+# venv/
+# __pycache__/
+# *.pyc
+# data/creditcard.csv
+# .env
+
+# venv/
+# data/creditcard.csv
+# __pycache__/
+# *.pyc
+
+
+# venv/
+# .env
+# __pycache__/
+# *.pyc
+# data/creditcard.csvdata/creditcard.csv
+
+venv/
+.env
+__pycache__/
+*.pyc
+data/creditcard.csv
